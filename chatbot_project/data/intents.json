@@ -1,0 +1,34 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Is anyone there?", "Good morning", "Hey"],
+      "responses": ["Hello! Welcome to our store. How can I help you today?", "Hi there! What can I assist you with?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "Ok thanks bye"],
+      "responses": ["Have a great day!", "Thank you for visiting. Goodbye!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful", "Awesome, thanks"],
+      "responses": ["Happy to help!", "Any time!", "My pleasure."]
+    },
+    {
+      "tag": "pricing",
+      "patterns": ["How much does it cost?", "What are your prices?", "Do you have a pricing page?", "Is it expensive?"],
+      "responses": ["Our prices vary depending on the product. You can view our full catalog and pricing on our 'Shop' page!"]
+    },
+    {
+      "tag": "shipping",
+      "patterns": ["How long does shipping take?", "Do you deliver?", "When will my order arrive?", "Shipping costs"],
+      "responses": ["Standard shipping takes 3-5 business days. We offer free shipping on orders over ₹1000!"]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["How can I contact a human?", "Customer support number", "Can I speak to a real person?", "Email address"],
+      "responses": ["You can reach our human support team at support@ourbusiness.com or call us at 1800-123-4567 during business hours."]
+    }
+  ]
+}
